@@ -1,0 +1,20 @@
+{
+  "name": "sell-now-or-store",
+  "productName": "Sell Now or Store",
+  "version": "1.0.0",
+  "description": "Onion and maize sell-or-store forecasts for Karnataka mandis",
+  "author": "Team 10",
+  "main": "main.js",
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.team10.sellnoworstore",
+    "icon": "icon.png",
+    "files": ["main.js", "icon.png"],
+    "mac": { "target": "dmg", "category": "public.app-category.education" },
+    "win": { "target": "nsis" },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true }
+  }
+}

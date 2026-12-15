@@ -1,0 +1,4 @@
+<resources>
+    <!-- The online dashboard this app opens. Change it here if your Streamlit link is different. -->
+    <string name="app_url">https://sell-now-or-store.streamlit.app</string>
+</resources>
